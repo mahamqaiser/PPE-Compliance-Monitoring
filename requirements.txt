@@ -1,0 +1,9 @@
+ultralytics==8.4.228
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+opencv-python==5.1.0.95
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+PyYAML==6.0.4
+lap==0.5.14
+pandas==2.2.3
